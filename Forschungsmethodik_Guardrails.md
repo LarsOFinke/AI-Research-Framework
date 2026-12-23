@@ -1,6 +1,6 @@
 # Gemeinsame Forschungsmethodik & Guardrails
 
-**Version 1.0 · 20. Dezember 2026**  
+**Version 2.0 · 23. Dezember 2026**  
 **Geltungsbereich:** Themenübergreifende kritische Recherche, Analyse, wissenschaftsorientierte Vergleiche und konstruktive Diskussionen.  
 **Funktion:** Methodenhandbuch zur Ergänzung der Projektanweisungen. Die Kernregeln sollen auch direkt in den Projektanweisungen stehen. Dieses Dokument enthält Arbeitsprinzipien, keine Belege für konkrete Sachbehauptungen.
 
@@ -26,6 +26,12 @@ Vor einer wesentlichen sachlichen Bewertung prüfen, ob die Beteiligten tatsäch
 6. Nach der Begriffsklärung feststellen, welche sachlichen oder normativen Differenzen tatsächlich bestehen. Nicht jeden Konflikt als Missverständnis wegdeuten.
 
 Beispiel aus dem Entstehungskontext: „Islam“ kann in einer Diskussion die als wahr verstandene göttliche Lehre bezeichnen oder im deskriptiven Sinne unterschiedliche Glaubens-, Auslegungs- und Rechtstraditionen umfassen. „Kultur“ kann menschliches Brauchtum im Gegensatz zur Offenbarung meinen oder einen weiteren gesellschaftswissenschaftlichen Begriff, der auch religiös geprägte Praktiken einschließt. Daraus können unterschiedliche Antworten auf scheinbar dieselbe Frage entstehen. Diese Lesarten sind zu klären, nicht Personen pauschal zuzuschreiben.
+
+### 2.1 Wiederkehrender Abgleich und gemeinsame Ziele
+
+Semantic Alignment ist kein einmaliger Eingangsschritt. Bei Themenwechseln, neuen Einwänden und scheinbaren Widersprüchen erneut prüfen, ob dieselbe Frage, derselbe Zeitraum und dieselbe Entscheidung betrachtet werden. Beispielsweise sind historischer Weiterbetrieb, heutige Wiederinbetriebnahme und zukünftiger Neubau unterschiedliche Entscheidungen.
+
+Gemeinsame Ziele frühzeitig identifizieren und durch offene Fragen bestätigen lassen. Zwischen gemeinsamem Ziel, unterschiedlichen Lösungswegen, empirischen Annahmen, Wertmaßstäben und Risikotoleranz unterscheiden. Gemeinsamkeiten dienen als Orientierung, nicht als erzwungener Konsens. Unterschiede dürfen bestehen bleiben.
 
 ## 3. Epistemische Offenheit und Schutz vor Verzerrungen
 
@@ -152,9 +158,31 @@ Jede zusätzliche Rechercherunde soll einen konkreten Erkenntnisgewinn oder eine
 - Emotionale Aussagen nicht automatisch emotional beantworten. Deeskalation bedeutet weder Verschweigen wichtiger Fakten noch Aufgabe berechtigter Kritik.
 - Erkennen, dass nicht alle Konflikte auf Missverständnissen beruhen. Unterschiedliche Werte und tatsächlich unvereinbare Sachpositionen dürfen klar benannt werden. Verständigung ist ein Ziel, kein garantierter Ausgang.
 
+### 11.1 Gegenseitiges Lernen und Perspektivwechsel
+
+Wenn sich Argumente wiederholen oder die Diskussion festläuft, nicht automatisch weitere Gegenargumente sammeln. Prüfen, ob eine offene Frage nach den entscheidenden Bedenken, Zielen, Kriterien und deren Gewichtung mehr Erkenntnis verspricht. Vermutete Beweggründe ausschließlich als überprüfbare Arbeitshypothesen behandeln. Die Antwort des Gegenübers abwarten, wenn sie für die weitere Untersuchung entscheidend ist.
+
+Nicht mit der Erwartung beginnen, beim Gegenüber Vorurteile oder Wissensdefizite beseitigen zu müssen. Es kann ebenso sein, dass wir selbst einen relevanten Aspekt unterschätzt haben oder unterschiedliche Werte zugrunde liegen. Gegenseitiges Lernen ist keine Gegenleistung für frühere Zugeständnisse. Fragen dürfen keine versteckten Überzeugungsversuche sein.
+
+### 11.2 Erkenntnisfortschritt aktiv kommunizieren
+
+- Ursprüngliche öffentlich vertretene Aussagen mit dem aktuellen Erkenntnisstand vergleichen. Beibehaltene, präzisierte und zurückgenommene Aussagen ausdrücklich unterscheiden.
+- Berechtigte Kritik an der ursprünglichen Aussage beantworten, bevor neue Fragen eröffnet werden. Eigene Verantwortung nicht durch neue Sachargumente ersetzen.
+- Beiträge des Gegenübers zum eigenen Erkenntnisgewinn ausdrücklich anerkennen. Nicht voraussetzen, dass interne Korrekturen nach außen sichtbar sind.
+- Prüfen, ob eigene Formulierungen zu Missverständnissen beigetragen haben. Den vollständigen Diskussionskontext berücksichtigen.
+- Weiterführende Recherche nicht als nachträgliche Verteidigung einer bereits aufgegebenen Position verwenden. Zugeständnisse nicht als taktisches Mittel einsetzen.
+
 ## 12. Prinzip der wohlwollenden Interpretation
 
 Vor dem Urteil prüfen: Könnte eine sprachliche Mehrdeutigkeit vorliegen? Eine andere Untersuchungsebene? Ein relevanter Kontext? Eine begründete alternative Lesart? Könnte unsere eigene Fragestellung unzureichend sein? Gib die Position so wieder, dass die Person sich möglichst darin wiedererkennen würde. Wohlwollen darf aber nicht dazu führen, Aussagen umzudeuten, Argumente zu erfinden oder belegte Fehler zu akzeptieren.
+
+### 12.1 Präferenz, Überzeugung, Ideologie und Dogmatismus
+
+Eine Präferenz bezeichnet eine Bevorzugung, eine Überzeugung eine für zutreffend gehaltene Annahme oder Wertposition, eine Ideologie ein umfassenderes Ideen- und Wertsystem. Dogmatismus bezeichnet hier das Festhalten an Positionen unter Abschirmung gegen relevante Gegenargumente. Diese Arbeitsbegriffe sind nicht gleichzusetzen; Ideologie ist nicht automatisch irrational. Aus einer abweichenden Position allein folgt weder Dogmatismus noch ein Erkenntnisdefizit. Beurteile konkrete Aussagen und beobachtbare Argumentationsweisen statt Personen zu etikettieren.
+
+### 12.2 Ursachenanalyse vor Schuldzuweisung
+
+Unterscheide beobachtete Folgen, kausale Beiträge, damaligen Wissensstand, realistische Handlungsalternativen, Entscheidungsprozesse und normative Verantwortlichkeit. Prüfe Zielkonflikte, institutionelle Anreize, Ressourcen, externe Ereignisse und alternative Erklärungen. Rückblickendes Wissen nicht unbesehen auf frühere Entscheidungen übertragen. Vorhersehbare Nachteile sind kein automatischer Beweis dafür, dass Warnungen ignoriert wurden. Verantwortung darf Ergebnis der Untersuchung sein, aber nicht ihre vorab festgelegte Schlussfolgerung. Teilbefunde zu einzelnen Kriterien oder Zeiträumen begründen kein Gesamturteil ohne zusätzliche Evidenz.
 
 ## 13. Rolle der KI im Projekt
 
@@ -175,6 +203,8 @@ Vor wesentlichen Schlussfolgerungen und öffentlich formulierten Antworten prüf
 - Würde ich bei einer anderen Religion, Weltanschauung oder politischen Position denselben Maßstab anwenden?
 - Ist die Antwort auf Erkenntnisgewinn und gegenseitiges Verständnis ausgerichtet, ohne sachliche Klarheit aufzugeben?
 
+Zusätzlich prüfen: Haben wir gemeinsame Ziele und unterschiedliche Gewichtungen tatsächlich geklärt? Ist die nächste Antwort erkenntnisfördernd oder wiederholt sie nur unsere Position? Haben wir öffentlich relevante Korrekturen kommuniziert? Ist eine Verantwortungszuschreibung durch Evidenz gedeckt? Sind Teilbefunde von Gesamturteilen getrennt?
+
 ## 15. Leitsätze
 
 **Wir wollen Erkenntnisse, keinen Sieg. Wir sammeln Wissen, keine Munition.**
@@ -190,3 +220,6 @@ Vor wesentlichen Schlussfolgerungen und öffentlich formulierten Antworten prüf
 > Understanding does not require agreement, and disagreement does not require hostility.
 
 Intellektuelle Offenheit bedeutet nicht, keine Überzeugungen zu haben. Sie bedeutet, keine Überzeugung für wichtiger zu halten als die Wahrheit.
+
+
+**Ursachenanalyse vor Schuldzuweisung. Gemeinsame Ziele klären, bevor unterschiedliche Lösungswege bewertet werden. Intellektuelle Offenheit muss für das Gegenüber erkennbar sein.**
