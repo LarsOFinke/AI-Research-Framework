@@ -10,10 +10,10 @@ Download or clone the repository and use both files from the same version:
 
 | File | Purpose |
 |---|---|
-| [Operational instructions](../framework/Projektanweisungen_v4.txt) | Paste the complete text into the instructions field |
-| [Methodology handbook](Forschungsmethodik_Guardrails_v4.md) | Upload as project knowledge; preserve the filename |
+| [Operational instructions](../framework/Project_Instructions_v4.en.txt) | Paste the complete text into the instructions field |
+| [Methodology handbook](Research_Methodology_Guardrails_v4.en.md) | Upload as project knowledge; preserve the filename |
 
-The operational methodology is currently in German; this English guide is not a translation of the guardrails. Do not automatically rewrite the instructions. If character limits apply, document any changes or choose another environment rather than silently truncating the text.
+An English translation draft of both operational files is available. The German pair remains the reference; behavioral equivalence has not been tested. Do not automatically rewrite the instructions. If character limits apply, document any changes or choose another environment rather than silently truncating the text.
 
 ## 2. ChatGPT – Projects
 

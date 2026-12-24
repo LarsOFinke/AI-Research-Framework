@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this repository if you use the framework."
-title: "AI Research Framework"
+title: "VERITAS: A Framework for Critical Inquiry and Human–AI Collaboration"
 type: software
 authors:
   - name: "LarsOFinke"

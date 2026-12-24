@@ -5,3 +5,6 @@ Das Framework entsteht in iterativer Mensch-KI-Kooperation. KI unterstützt Rech
 Dokumentationsentwurf vom 2026-12-24: Roadmap, Arbeitsweise, Vorlagen und Integrationsänderungen wurden auf menschlichen Auftrag KI-gestützt erstellt. Keine unabhängige Validierung oder menschliche Freigabe dieses Pakets behauptet. Künftige Beiträge gemäß [Arbeitsweise](WORKFLOW.md) zeitnah erfassen.
 
 CS-002/D-002: menschlich bereitgestellter Dialog und Lernpunkt; KI-gestützte Abstraktion, Hypothese und Testentwurf. Keine unabhängige Prüfung, keine belegte KI-Mitwirkung am ursprünglichen Dialog, keine dokumentierte Veröffentlichungsfreigabe.
+
+
+Die englischen operativen Fassungen wurden KI-gestützt übersetzt. Menschliche fachliche Freigabe und sprachübergreifende Verhaltenstests stehen aus.

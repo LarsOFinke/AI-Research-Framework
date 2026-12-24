@@ -1,15 +1,19 @@
-# AI Research Framework
+# VERITAS
+
+*Verification, Epistemic Research, Inquiry, Transparency and Self-Correction*
 
 **A methodological framework for evidence-based, transparent and bias-aware human–AI research and decision-making.**
 
 [German version](README.md) · [Architecture (German)](docs/architecture.md)
 
-> Seek knowledge, not ammunition.
+> We seek understanding, not victory. We gather knowledge, not ammunition.
+
+[DE / EN language status](docs/language-status.md)
 
 ## Quick Start
 1. Create a new AI project or Gem.
-2. Paste the complete [operational instructions](framework/Projektanweisungen_v4.txt) into the project instructions.
-3. Upload the [methodology handbook](docs/Forschungsmethodik_Guardrails_v4.md) as project knowledge.
+2. Paste the complete [operational instructions](framework/Project_Instructions_v4.en.txt) into the project instructions.
+3. Upload the [methodology handbook](docs/Research_Methodology_Guardrails_v4.en.md) as project knowledge.
 4. Start a new chat and verify the setup.
 
 **[Setup guide for ChatGPT, Claude, Gemini and other AI environments](docs/installation.en.md)**
@@ -25,8 +29,8 @@ Priority levels resolve conflicts: P0 epistemic integrity, P1 analytical quality
 ## Documentation
 - [Research and development roadmap (German)](ROADMAP.md)
 - [Scientific development workflow (German)](WORKFLOW.md) and [decision log (German)](development/decisions/README.md)
-- [Methodology handbook (German)](docs/Forschungsmethodik_Guardrails_v4.md)
-- [Operational instructions (German)](framework/Projektanweisungen_v4.txt)
+- [Methodology handbook (English draft)](docs/Research_Methodology_Guardrails_v4.en.md)
+- [Operational instructions (English draft)](framework/Project_Instructions_v4.en.txt)
 - [Development journal](development/README.md)
 - [Evaluation plan](evaluation/README.md)
 - [Research foundations](research/README.md)

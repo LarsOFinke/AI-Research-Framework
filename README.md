@@ -1,10 +1,14 @@
-# AI Research Framework
+# VERITAS
+
+*Verification, Epistemic Research, Inquiry, Transparency and Self-Correction*
 
 **Methodisches Framework für evidenzbasierte, nachvollziehbare und biasbewusste Mensch-KI-Recherche und Entscheidungsfindung.**
 
 [English version](README.en.md) · [Architektur](docs/architecture.md)
 
-> Erkenntnisse statt Munition gewinnen.
+> Wir wollen Erkenntnisse, keinen Sieg. Wir sammeln Wissen, keine Munition.
+
+[DE / EN language status](docs/language-status.md)
 
 ## Quick Start
 1. Ein neues KI-Projekt oder einen Gem erstellen.

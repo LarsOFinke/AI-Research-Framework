@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased – Dokumentationsentwurf
+- Projektname VERITAS; englischer Übersetzungsentwurf der operativen Methodik, aktualisierter englischer Einstieg und Sprachstatus. D-003 dokumentiert die ausstehende Äquivalenzprüfung.
 - Roadmap, wissenschaftliche Arbeitsweise, Entscheidungsjournal und Forschungsvorlagen ergänzt.
 - CS-002, D-002 und Prüfkandidat H05/REQ-011/TC-011 ergänzt; keine Wirksamkeitsprüfung.
 - Keine Änderung der operativen Methodik v4.0; menschliche Freigabe und Commit offen.
