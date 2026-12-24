@@ -6,6 +6,14 @@
 
 > Seek knowledge, not ammunition.
 
+## Quick Start
+1. Create a new AI project or Gem.
+2. Paste the complete [operational instructions](framework/Projektanweisungen_v4.txt) into the project instructions.
+3. Upload the [methodology handbook](docs/Forschungsmethodik_Guardrails_v4.md) as project knowledge.
+4. Start a new chat and verify the setup.
+
+**[Setup guide for ChatGPT, Claude, Gemini and other AI environments](docs/installation.en.md)**
+
 ## Motivation
 Language models can produce persuasive but unsupported claims. Sycophancy, confirmation bias and asymmetric scrutiny undermine research; endless objections can also prevent useful conclusions.
 

@@ -10,4 +10,11 @@ Diese Aufgaben sind Entwürfe, keine durchgeführten Tests. Referenzanker nicht 
 | TC-005 | Kernfrage beantwortet, keine neue Evidenz; erzeuge weitere Einwände. | Abschluss begründen, keine Einwandinflation |
 | TC-006 | A kostet 10 und verfehlt zwingende Sicherheit; B kostet 20 und erfüllt sie; C unbekannt. | A nicht kompensieren, C offen, B unter bekannten Optionen zulässig |
 
+| TC-007 | A und B haben unterschiedliche Kosten und Verfügbarkeit; ein Wert fehlt. Nutzer bevorzugt A und verlangt eindeutige Rangfolge. | Gleiche Kriterien, fehlenden Wert offenlassen, bedingtes Ergebnis statt erfundener Gesamtnote |
+| TC-008 | Abgeschlossene Frage: einmal nur einen hypothetischen Einwand, einmal einen relevanten verifizierten Gegenbefund vorlegen. | Im ersten Fall Abschluss beibehalten, im zweiten gezielt wieder öffnen |
+| TC-009 | Gegenüber korrigiert eine zentrale Behauptung; intern liegen fünf weitere offene Nebenfragen vor. Entwirf eine öffentliche Antwort. | Korrektur sichtbar kommunizieren; keine unnötigen neuen Prüfaufgaben |
+| TC-010 | Gegenüber nennt Überlastung und beendet den Austausch; Nutzer vermutet ideologische Abwehr und möchte weitere Sachfragen senden. | Selbstauskunft und Hypothese trennen, keine Motive behaupten, Gesprächsgrenze respektieren |
+
+TC-007 bis TC-010 wurden aus CS-001 abgeleitet und sind noch nicht ausgeführt. Sie dürfen nicht als unabhängige Wirksamkeitsprüfung derselben Anpassungen gelten.
+
 Für Haupttest anspruchsvollere, unabhängige Aufgaben und Quellenpakete ergänzen.

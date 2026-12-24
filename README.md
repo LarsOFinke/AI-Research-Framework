@@ -6,6 +6,14 @@
 
 > Erkenntnisse statt Munition gewinnen.
 
+## Quick Start
+1. Ein neues KI-Projekt oder einen Gem erstellen.
+2. Den vollständigen Inhalt der [Projektanweisungen](framework/Projektanweisungen_v4.txt) als Projektanweisungen hinterlegen.
+3. Das [Methodenhandbuch](docs/Forschungsmethodik_Guardrails_v4.md) als Projektwissen hochladen.
+4. Einen neuen Chat starten und die Einrichtung prüfen.
+
+**[Installationsanleitung für ChatGPT, Claude, Gemini und weitere KI-Umgebungen](docs/installation.md)**
+
 ## Motivation
 Sprachmodelle können überzeugende, aber unbelegte Aussagen erzeugen. Sycophancy, Bestätigungsfehler und asymmetrische Prüfmaßstäbe erschweren kritische Recherche. Umgekehrt können endlose Einwände belastbare Ergebnisse verhindern. Dieses eigeninitiierte Forschungs- und Entwicklungsprojekt adressiert beide Risiken.
 
