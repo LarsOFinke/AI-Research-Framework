@@ -41,11 +41,13 @@ P0 Erkenntnisintegrität hat bei Zielkonflikten Vorrang vor P1 analytischer Qual
 
 | Bereich | Zweck | Einstieg |
 |---|---|---|
-| `framework/` | Alles für die Anwendung von VERITAS | [Framework](framework/README.md) · [Installation](framework/installation.md) · [Architektur](framework/architecture.md) · [Sprachstatus](framework/language-status.md) |
+| `framework/` | Alles für die Anwendung von VERITAS | [Framework](framework/README.md) · [Installation](framework/installation.md) · [Architektur](framework/architecture.md) · [Sprachstatus](framework/language-status.md) · [Kritischer Umgang mit KI-Antworten](framework/Kritischer_Umgang_mit_KI.md) |
 | `development/` | Fallstudien, Entscheidungen und Begründungen | [Entwicklungsjournal](development/README.md) · [CS-001](development/case-studies/CS-001-energy-transition.md) · [CS-002](development/case-studies/CS-002-communicative-context.md) · [Entscheidungen](development/decisions/README.md) |
 | `evaluation/` | Tests, Bewertung und Reproduzierbarkeit | [Übersicht](evaluation/README.md) · [Protokoll](evaluation/protocol.md) · [Rubrik](evaluation/rubric.md) · [Testfälle](evaluation/test-cases/README.md) · [Rückverfolgbarkeit](evaluation/traceability.md) · [Ergebnisse](evaluation/results/README.md) |
 | `research/` | Wissenschaftliche Grundlagen und Literatur | [Forschung](research/README.md) · [Literaturvorlage](research/templates/literature.md) |
 | Hauptverzeichnis | Projektziele, Arbeitsweise und Transparenz | [Roadmap](ROADMAP.md) · [Workflow](WORKFLOW.md) · [Changelog](CHANGELOG.md) · [Mitwirken](CONTRIBUTING.md) · [KI-Transparenz](AI_DISCLOSURE.md) · [Zitation](CITATION.cff) |
+
+Die ergänzende [Nutzeranleitung zur kritischen Prüfung von KI-Antworten](framework/Kritischer_Umgang_mit_KI.md) zeigt, wie Menschen Auftragstreue, Vollständigkeit, Quellen und Schlussfolgerungen kontrollieren können. Sie ist kein zusätzliches Pflichtdokument im KI-Kontext.
 
 Wer VERITAS nutzen möchte, benötigt nur das zusammengehörige Anweisungs- und Handbuchpaar im KI-Kontext. Wer mitentwickeln möchte, beginnt mit Roadmap und Workflow; wer evaluieren möchte, mit dem Evaluationsprotokoll.
 

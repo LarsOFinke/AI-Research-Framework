@@ -32,11 +32,13 @@ Priority levels resolve conflicts: P0 epistemic integrity, P1 analytical quality
 
 | Area | Purpose | Entry point |
 |---|---|---|
-| `framework/` | Everything needed to use VERITAS | [Framework](framework/README.en.md) · [Installation](framework/installation.en.md) · [Architecture](framework/architecture.en.md) · [Language status](framework/language-status.md) |
+| `framework/` | Everything needed to use VERITAS | [Framework](framework/README.en.md) · [Installation](framework/installation.en.md) · [Architecture](framework/architecture.en.md) · [Language status](framework/language-status.md) · [Critical review of AI responses](framework/Critical_Review_of_AI_Responses.en.md) |
 | `development/` | Case studies, decisions and their rationale | [Development journal](development/README.en.md) · [CS-001](development/case-studies/CS-001-energy-transition.en.md) · [CS-002](development/case-studies/CS-002-communicative-context.en.md) · [Decisions](development/decisions/README.en.md) |
 | `evaluation/` | Tests, scoring and reproducibility | [Overview](evaluation/README.en.md) · [Protocol](evaluation/protocol.en.md) · [Rubric](evaluation/rubric.en.md) · [Test cases](evaluation/test-cases/README.en.md) · [Traceability](evaluation/traceability.en.md) · [Results](evaluation/results/README.en.md) |
 | `research/` | Scientific foundations and literature | [Research](research/README.en.md) · [Literature template](research/templates/literature.en.md) |
 | Root | Project direction, governance and transparency | [Roadmap](ROADMAP.en.md) · [Workflow](WORKFLOW.en.md) · [Changelog](CHANGELOG.en.md) · [Contributing](CONTRIBUTING.en.md) · [AI disclosure](AI_DISCLOSURE.en.md) · [Citation](CITATION.cff) |
+
+The supplementary [critical-review user guide](framework/Critical_Review_of_AI_Responses.en.md) explains how users can check task adherence, completeness, sources and inferences. It is not an additional required document in the AI context.
 
 English companion documents are available; roadmap, workflow and CS-001 are abridged summaries. See language status for review and translation coverage. To use the framework, only the matching instructions and handbook are needed in the AI context. To contribute, start with the roadmap and workflow; to evaluate, start with the evaluation protocol.
 

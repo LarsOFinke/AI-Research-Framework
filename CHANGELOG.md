@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased – Dokumentationsentwurf
+- D-007: Nutzeranleitung „Kritischer Umgang mit KI-Antworten“ integriert; englische Übersetzung, Verlinkungen und Sprachstatus ergänzt. Keine Änderung der operativen Guardrails.
 - D-006: CC BY-SA 4.0 gewählt; Lizenz, zweisprachige Nutzungshinweise und Forschungsdaten-Governance ergänzt.
 - D-005: lokale DE/EN-READMEs, Glossar, englische Forschungsdokumentation und technischer Audit; drei längere Dokumente zunächst als englische Kurzfassungen.
 - D-004: `docs/` in `framework/` konsolidiert, zweisprachige Einstiegsseiten und Repository-Navigation ergänzt; deutsche Installationsanleitung an Sprachstatus angepasst.

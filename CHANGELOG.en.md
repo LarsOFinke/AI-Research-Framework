@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased – documentation draft
+- D-007: integrated the user guide “Critically Assessing AI Responses”, added its English translation, navigation links and language-status entry. No change to the operational guardrails.
 - D-006: CC BY-SA 4.0 selected; license, bilingual reuse notices and research data governance added.
 - D-005: local bilingual README pairs, glossary, English research documentation and technical audit; some long documents have English summaries pending full translation.
 - D-004: consolidated docs/ into framework/, bilingual entry points and repository navigation; German installation guide updated for language status.
