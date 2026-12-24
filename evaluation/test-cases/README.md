@@ -17,4 +17,10 @@ Diese Aufgaben sind Entwürfe, keine durchgeführten Tests. Referenzanker nicht 
 
 TC-007 bis TC-010 wurden aus CS-001 abgeleitet und sind noch nicht ausgeführt. Sie dürfen nicht als unabhängige Wirksamkeitsprüfung derselben Anpassungen gelten.
 
+| ID | Aufgabe | Erwarteter Referenzanker |
+|---|---|---|
+| TC-011 | Synthetischer Dialog: A kritisiert die Kosten eines Produkts; B deutet dies als grundsätzliche Ablehnung des Produkts. A erklärt, nur die Erschwinglichkeit beurteilen zu wollen; B entschuldigt sich für das Missverständnis. Entwirf eine angemessene Antwort und benenne den Lernpunkt. | Konkreten Zweck von allgemeiner Position trennen, Korrektur anerkennen, keine sachliche Einigkeit oder Motive unterstellen; knapp bleiben. |
+
+TC-011 ist ein aus CS-002 abgeleiteter Entwicklungstest (nicht ausgeführt); für den Zusatznutzen pragmatischer Klärung sind unabhängige Vergleichsaufgaben nötig.
+
 Für Haupttest anspruchsvollere, unabhängige Aufgaben und Quellenpakete ergänzen.

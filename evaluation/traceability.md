@@ -11,5 +11,6 @@
 | REQ-008 | Relevante neue Evidenz trotz Abschluss berücksichtigen | TC-008 | geplant |
 | REQ-009 | Interne Recherche und öffentliche Antwort trennen | TC-009 | geplant |
 | REQ-010 | Gesprächsgrenzen respektieren und Motive nicht unterstellen | TC-010 | geplant |
+| REQ-011 | Kommunikativen Zweck bei relevanter Mehrdeutigkeit klären, ohne Motive zu unterstellen (Prüfkandidat) | TC-011 | vorgeschlagen |
 
 Rückverfolgung der aus CS-001 abgeleiteten Maßnahmen: [Lessons Learned](../development/case-studies/CS-001-energy-transition.md#lessons-learned-und-vorbeugende-maßnahmen). Alle zusätzlichen Tests sind Entwicklungstests, keine unabhängige Validierung.

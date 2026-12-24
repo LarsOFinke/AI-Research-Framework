@@ -34,6 +34,8 @@ Sprachmodelle können überzeugende, aber unbelegte Aussagen erzeugen. Sycophanc
 P0 Erkenntnisintegrität hat bei Zielkonflikten Vorrang vor P1 analytischer Qualität, P2 Ergebnisbildung und P3 Kommunikation. Alle Ebenen bleiben verbindlich; dies ist keine zeitliche Abfolge.
 
 ## Dokumentation
+- [Entwicklungs- und Forschungsroadmap](ROADMAP.md)
+- [Wissenschaftliche Arbeitsweise](WORKFLOW.md) und [Entscheidungsjournal](development/decisions/README.md)
 - [Methodenhandbuch](docs/Forschungsmethodik_Guardrails_v4.md)
 - [Projektanweisungen](framework/Projektanweisungen_v4.txt)
 - [Architektur](docs/architecture.md)

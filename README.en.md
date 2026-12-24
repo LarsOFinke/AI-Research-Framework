@@ -23,6 +23,8 @@ Semantic alignment, anti-sycophancy, bias prevention, symmetric evaluation, evid
 Priority levels resolve conflicts: P0 epistemic integrity, P1 analytical quality, P2 conclusions and decision readiness, P3 communication. All remain applicable; they are not sequential stages. Evidence quality, relevance and impact are assessed separately.
 
 ## Documentation
+- [Research and development roadmap (German)](ROADMAP.md)
+- [Scientific development workflow (German)](WORKFLOW.md) and [decision log (German)](development/decisions/README.md)
 - [Methodology handbook (German)](docs/Forschungsmethodik_Guardrails_v4.md)
 - [Operational instructions (German)](framework/Projektanweisungen_v4.txt)
 - [Development journal](development/README.md)
