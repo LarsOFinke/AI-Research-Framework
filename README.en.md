@@ -48,3 +48,7 @@ Requirements engineering, prompt and context engineering, analytical reasoning, 
 
 
 [Glossary](GLOSSARY.md) · [Repository audit](REPOSITORY_AUDIT.md) · [Case studies](development/case-studies/README.en.md)
+
+## License
+
+[CC BY-SA 4.0](LICENSE) · [Reuse and scope](LICENSING.en.md) · [D-006](development/decisions/D-006-open-science-licensing.en.md)

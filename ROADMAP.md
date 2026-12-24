@@ -40,7 +40,7 @@ Status: **vorhanden** = Artefakt dokumentiert, nicht zwingend validiert; **vorbe
 ### M01 – Stabilisierung
 - [ ] Referenzversion unveränderlich sichern; Git-Historie und interne Stände soweit belegbar rekonstruieren.
 - [ ] Prioritäten P0–P3, Regelkonflikte, Redundanzen, Kontextbedarf und Konsistenz prüfen.
-- [ ] Lizenzentscheidung und Zitiermetadaten prüfen; keine Lizenz ohne Freigabe festlegen.
+- [ ] Lizenzwahl erfolgt (D-006); Rechte, Zitiermetadaten und Veröffentlichungsfreigabe prüfen.
 - [ ] Anforderungen mit [Traceability-Matrix](evaluation/traceability.md) und Tests verknüpfen.
 
 ### M02 – Wissenschaftliche Einordnung
@@ -128,3 +128,5 @@ Roadmap bei Releases, relevanten Fallstudien, Evaluationsergebnissen oder begrü
 Ergänzung: Die [wissenschaftliche Arbeitsweise](WORKFLOW.md) und das [Entscheidungsjournal](development/decisions/README.md) operationalisieren die Pflege dieser Roadmap. Dokumentationsentwurf D-001, Freigabe offen; kein Meilenstein dadurch abgeschlossen.
 
 D-005: Arbeitsordner und Sprachpflege konsolidiert; [Audit](REPOSITORY_AUDIT.md). M01 bleibt offen.
+
+D-006: Lizenz gewählt; Rechteprüfung, Veröffentlichungsfreigabe und Git-Referenz bleiben offen. Siehe [Entscheidung](development/decisions/D-006-open-science-licensing.md). M01 bleibt offen.

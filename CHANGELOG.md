@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased – Dokumentationsentwurf
+- D-006: CC BY-SA 4.0 gewählt; Lizenz, zweisprachige Nutzungshinweise und Forschungsdaten-Governance ergänzt.
 - D-005: lokale DE/EN-READMEs, Glossar, englische Forschungsdokumentation und technischer Audit; drei längere Dokumente zunächst als englische Kurzfassungen.
 - D-004: `docs/` in `framework/` konsolidiert, zweisprachige Einstiegsseiten und Repository-Navigation ergänzt; deutsche Installationsanleitung an Sprachstatus angepasst.
 - Projektname VERITAS; englischer Übersetzungsentwurf der operativen Methodik, aktualisierter englischer Einstieg und Sprachstatus. D-003 dokumentiert die ausstehende Äquivalenzprüfung.

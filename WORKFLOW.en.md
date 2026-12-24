@@ -19,3 +19,7 @@ Record human impulse, AI proposal, cooperative development, research, critique, 
 
 ## 10–11. Work sessions and workspaces
 Start with reference, milestone, goal, research mode, decisions and sources. End with actual changes, findings, counterevidence, checks performed/not performed, risks, AI contribution, approval and next step. Each workspace has DE/EN README explaining purpose, scope, contents, conventions, workflow and links. Local rules refine, not replace central rules; avoid duplication. Maintain both languages, IDs and evidence status; mark discrepancies. [Glossary](GLOSSARY.md) is a working aid, not a new operational rule. Translations require expert review. Prioritize M01/M02 after consolidation.
+
+## 12. Open Science and data governance (D-006)
+
+Follow [D-006](development/decisions/D-006-open-science-licensing.en.md) and [licensing guidance](LICENSING.en.md). Before public release verify rights, attribution, privacy and data availability. Keep sensitive primary data out of public Git; document lawful basis, access and retention before collection. Record releases with commit/tag and consider archival DOI. No archive or DOI is claimed until created.

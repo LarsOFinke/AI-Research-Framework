@@ -79,3 +79,7 @@ Zu Beginn jeder substanziellen Arbeitseinheit Referenzstand, Roadmap-Meilenstein
 ## 11. Arbeitsordner und Sprachpflege (D-005)
 
 Jeder Arbeitsordner dokumentiert Zweck, Geltungsbereich, Inhalt, Arbeitsweise, Konventionen und relevante Verweise in einer lokalen README (DE/EN). Lokale Regeln konkretisieren diesen Workflow, ersetzen ihn nicht. Widersprüche explizit klären. Umfang proportional halten; keine redundante Kopie zentraler Regeln. Bei Änderungen beide Sprachfassungen und Links prüfen, IDs und Evidenzstatus erhalten; Abweichungen markieren. Das [Glossar](GLOSSARY.md) dient als Arbeitshilfe, nicht als neue operative Regel. Übersetzungen sind bis zur fachlichen Prüfung Entwürfe. Nach organisatorischer Konsolidierung M01/M02 priorisieren; keine Freigabe oder empirische Verbesserung allein aus Dokumentationsänderungen ableiten.
+
+## 12. Open Science und Daten-Governance (D-006)
+
+[D-006](development/decisions/D-006-open-science-licensing.md) und [Lizenzhinweise](LICENSING.md) beachten. Vor Veröffentlichung Rechte, Namensnennung, Datenschutz und Datenverfügbarkeit prüfen. Sensible Primärdaten nicht in öffentliches Git aufnehmen; Rechtsgrundlage, Zugriff und Aufbewahrung vor Erhebung dokumentieren. Releases mit Commit/Tag erfassen und Archiv-DOI erwägen. Archiv oder DOI erst nach tatsächlicher Einrichtung behaupten.

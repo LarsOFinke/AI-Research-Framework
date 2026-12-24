@@ -12,3 +12,5 @@ Die englischen operativen Fassungen wurden KI-gestützt übersetzt. Menschliche 
 D-004: KI-gestützte Repository-Reorganisation und Navigation auf menschlichen Auftrag; keine unabhängige Usability-Prüfung.
 
 D-005: KI-gestützte Arbeitsordner-Dokumentation, Übersetzungen/englische Kurzfassungen, Glossar und technischer Audit. Keine unabhängige Äquivalenz- oder Verhaltensprüfung; siehe [Audit](REPOSITORY_AUDIT.md).
+
+D-006: Mensch wählte ausdrücklich CC BY-SA 4.0; KI entwarf zweisprachige Hinweise und Governance. Lizenzierung betrifft nur tatsächlich gehaltene Rechte; kein Urheberrechtsanspruch oder unabhängige Rechtsprüfung für KI-Ausgaben behauptet. Siehe [D-006](development/decisions/D-006-open-science-licensing.md).

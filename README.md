@@ -57,3 +57,7 @@ Requirements Engineering, Prompt und Context Engineering, analytisches Denken, k
 
 
 [Glossar](GLOSSARY.md) · [Repository-Audit](REPOSITORY_AUDIT.md) · [Fallstudien](development/case-studies/README.md)
+
+## Lizenz
+
+[CC BY-SA 4.0](LICENSE) · [Weiterverwendung und Geltungsbereich](LICENSING.md) · [D-006](development/decisions/D-006-open-science-licensing.md)

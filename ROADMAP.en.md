@@ -25,3 +25,5 @@ M03 depends on M01; M04 on M01–03; M05 on M04; M06 on M02/M03; M07 on M04 and 
 | H05: pragmatic clarification reduces unjustified position attributions | no benefit, new misattributions or excessive effort |
 
 Not preregistered. Define endpoints, minimum benefit, sample and analysis before main study. Risks: guardrail inflation, simulated verification, bias in evaluation, excessive skepticism or premature closure, version drift and unclear AI contributions. Record actual releases in changelog, reasons in decisions and tests in results. Preserve historical uncertainty; Git history not reviewed. D-005 does not complete M01. Next: M01 and M02, prepare M03.
+
+D-006: license selected; rights review, publication clearance and Git reference remain open. See [decision](development/decisions/D-006-open-science-licensing.en.md). M01 remains open.

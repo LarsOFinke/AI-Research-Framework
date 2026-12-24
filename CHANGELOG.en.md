@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased – documentation draft
+- D-006: CC BY-SA 4.0 selected; license, bilingual reuse notices and research data governance added.
 - D-005: local bilingual README pairs, glossary, English research documentation and technical audit; some long documents have English summaries pending full translation.
 - D-004: consolidated docs/ into framework/, bilingual entry points and repository navigation; German installation guide updated for language status.
 - VERITAS name, English operational translation draft, updated English entry and language status; D-003 records pending equivalence review.
