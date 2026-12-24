@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use the framework."
+title: "AI Research Framework"
+type: software
+authors:
+  - name: "Lars-O. Finke"
+version: "4.0"
+repository-code: "https://github.com/LarsOFinke/AI-Research-Framework"

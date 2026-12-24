@@ -1,23 +1,20 @@
-# Konzeptioneller Aufbau
+# Konzeptionelle Architektur
 
-[Zur Projektübersicht](../README.md)
+Version 4.0. Operative Projektanweisungen und ausführliches Handbuch bilden die Methodikschicht. Die Prioritäten P0–P3 lösen Zielkonflikte, nicht zeitliche Abfolgen. Quellenprüfung und Bias-Kontrolle begleiten alle Schritte.
 
-## Verantwortlichkeiten
+```mermaid
+flowchart TD
+ A[Fragestellung] --> B[Semantischer Abgleich]
+ B --> C[Symmetrische Recherche]
+ C --> D[Quellen- und Evidenzprüfung]
+ D --> E{Qualitätsprüfung}
+ E -->|Nacharbeit| C
+ E -->|Ausreichend| F[Bewertung und Sensitivität]
+ F --> G{Relevanter weiterer Erkenntnisgewinn?}
+ G -->|Ja| C
+ G -->|Nein| H[Ergebnis und Grenzen]
+ H --> I[Kommunikation und Reflexion]
+ I -.->|Neue Evidenz| B
+```
 
-Das Methodenhandbuch erläutert die methodischen Grundlagen. Die Projektanweisungen übersetzen diese in operative Regeln für die Interaktion mit einem Sprachmodell. Beide Ebenen sind zu unterscheiden: Eine dokumentierte Anforderung ist kein Nachweis ihrer zuverlässigen Umsetzung.
-
-## Logischer Ablauf
-
-1. Fragestellung, Begriffe und Anforderungen klären.
-2. Relevante Informationen und mögliche Gegenpositionen untersuchen.
-3. Evidenzstatus und potenzielle Verzerrungen prüfen.
-4. Schlussfolgerungen auf Konsistenz und Unsicherheit prüfen.
-5. Bei erkannten Mängeln überarbeiten; verbleibende Unsicherheiten offenlegen.
-
-## Systemgrenzen
-
-Das Regelwerk stellt keine technische Zugriffskontrolle, keinen automatischen Faktenprüfer und keine garantierte Sicherheitsbarriere dar. Die tatsächliche Umsetzung hängt unter anderem vom Sprachmodell, dem verfügbaren Kontext und den Quellen ab. Eine unabhängige Prüfung bleibt erforderlich.
-
-## Weiterentwicklung
-
-Eine spätere Evaluation könnte identische Anfragen mit und ohne Regelwerk vergleichen. Bewertungsmaßstäbe, Modellversionen und Versuchsbedingungen sollten vorab dokumentiert werden. Dieser Abschnitt beschreibt eine mögliche Weiterentwicklung, keine bereits durchgeführten Tests.
+Bewertung: Mindestanforderungen zuerst, Evidenzqualität separat, MCDA nur bei geeigneten Skalen und begründeter Kompensierbarkeit. Ergebnisse: robust, bedingt, Zielkonflikt oder offen. Entwicklungsjournal dokumentiert Änderungen; Evaluation prüft deren Wirkung getrennt. Keine automatisierte Pipeline.

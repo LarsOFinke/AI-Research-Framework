@@ -1,6 +1,6 @@
 # Gemeinsame Forschungsmethodik & Guardrails
 
-**Version 4.1 · 24. Dezember 2026**  
+**Version 4.0 · 24. Dezember 2026**  
 Themenübergreifendes Arbeits- und Methodenhandbuch für kritische Recherche, Analyse, Bewertung und konstruktiven Diskurs. Ergänzt die kompakten Projektanweisungen; enthält keine Belege für konkrete Sachbehauptungen. Die Methodik gilt für Nutzer und KI gleichermaßen und wird proportional zur Aufgabe angewandt.
 
 ## 0. Prioritäten und Anwendung
