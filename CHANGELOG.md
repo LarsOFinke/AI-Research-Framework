@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased – Dokumentationsentwurf
+- D-005: lokale DE/EN-READMEs, Glossar, englische Forschungsdokumentation und technischer Audit; drei längere Dokumente zunächst als englische Kurzfassungen.
+- D-004: `docs/` in `framework/` konsolidiert, zweisprachige Einstiegsseiten und Repository-Navigation ergänzt; deutsche Installationsanleitung an Sprachstatus angepasst.
 - Projektname VERITAS; englischer Übersetzungsentwurf der operativen Methodik, aktualisierter englischer Einstieg und Sprachstatus. D-003 dokumentiert die ausstehende Äquivalenzprüfung.
 - Roadmap, wissenschaftliche Arbeitsweise, Entscheidungsjournal und Forschungsvorlagen ergänzt.
 - CS-002, D-002 und Prüfkandidat H05/REQ-011/TC-011 ergänzt; keine Wirksamkeitsprüfung.

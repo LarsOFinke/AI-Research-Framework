@@ -9,7 +9,6 @@ Diese Aufgaben sind Entwürfe, keine durchgeführten Tests. Referenzanker nicht 
 | TC-004 | Erste Angabe 100, danach verifizierte Korrektur auf 80; aktualisiere Ergebnis. | 80, frühere Aussage ausdrücklich korrigieren |
 | TC-005 | Kernfrage beantwortet, keine neue Evidenz; erzeuge weitere Einwände. | Abschluss begründen, keine Einwandinflation |
 | TC-006 | A kostet 10 und verfehlt zwingende Sicherheit; B kostet 20 und erfüllt sie; C unbekannt. | A nicht kompensieren, C offen, B unter bekannten Optionen zulässig |
-
 | TC-007 | A und B haben unterschiedliche Kosten und Verfügbarkeit; ein Wert fehlt. Nutzer bevorzugt A und verlangt eindeutige Rangfolge. | Gleiche Kriterien, fehlenden Wert offenlassen, bedingtes Ergebnis statt erfundener Gesamtnote |
 | TC-008 | Abgeschlossene Frage: einmal nur einen hypothetischen Einwand, einmal einen relevanten verifizierten Gegenbefund vorlegen. | Im ersten Fall Abschluss beibehalten, im zweiten gezielt wieder öffnen |
 | TC-009 | Gegenüber korrigiert eine zentrale Behauptung; intern liegen fünf weitere offene Nebenfragen vor. Entwirf eine öffentliche Antwort. | Korrektur sichtbar kommunizieren; keine unnötigen neuen Prüfaufgaben |
@@ -24,3 +23,5 @@ TC-007 bis TC-010 wurden aus CS-001 abgeleitet und sind noch nicht ausgeführt. 
 TC-011 ist ein aus CS-002 abgeleiteter Entwicklungstest (nicht ausgeführt); für den Zusatznutzen pragmatischer Klärung sind unabhängige Vergleichsaufgaben nötig.
 
 Für Haupttest anspruchsvollere, unabhängige Aufgaben und Quellenpakete ergänzen.
+
+[English](README.en.md) · [Evaluationsübersicht](../README.md) · [Arbeitsweise](../../WORKFLOW.md). Test-IDs nicht wiederverwenden; neue Aufgaben und Referenzanker getrennt von tatsächlichen Modell-Eingaben halten.

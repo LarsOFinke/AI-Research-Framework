@@ -6,7 +6,7 @@
 
 ## 1. Zweck und Geltungsbereich
 
-Dieses Dokument regelt die Entwicklung und Untersuchung des Frameworks, nicht dessen operative Anwendung. Die [Roadmap](ROADMAP.md) definiert Ziele; das [Methodenhandbuch](docs/Forschungsmethodik_Guardrails_v4.md) regelt Recherche; das [Evaluationsprotokoll](evaluation/protocol.md) regelt Vergleichstests. Bei Widersprüchen wird die zuständige Dokumentation ausdrücklich korrigiert, nicht stillschweigend umgedeutet. Die Arbeitsweise ist ein eigener, noch nicht validierter Vorschlag; ihre wissenschaftliche Anschlussfähigkeit ist in M02 zu prüfen (insbesondere Design Science Research und Open Science).
+Dieses Dokument regelt die Entwicklung und Untersuchung des Frameworks, nicht dessen operative Anwendung. Die [Roadmap](ROADMAP.md) definiert Ziele; das [Methodenhandbuch](framework/Forschungsmethodik_Guardrails_v4.md) regelt Recherche; das [Evaluationsprotokoll](evaluation/protocol.md) regelt Vergleichstests. Bei Widersprüchen wird die zuständige Dokumentation ausdrücklich korrigiert, nicht stillschweigend umgedeutet. Die Arbeitsweise ist ein eigener, noch nicht validierter Vorschlag; ihre wissenschaftliche Anschlussfähigkeit ist in M02 zu prüfen (insbesondere Design Science Research und Open Science).
 
 ## 2. Grundsätze
 
@@ -75,3 +75,7 @@ Für eine spätere Einreichung ein Paket vorbereiten: Forschungsfrage und Stand 
 Zu Beginn jeder substanziellen Arbeitseinheit Referenzstand, Roadmap-Meilenstein, Ziel, Forschungsmodus, offene Entscheidungen und benötigte Quellen klären. Am Ende festhalten: tatsächliche Änderungen, Erkenntnisse und Gegenbefunde, Prüfungen (durchgeführt/nicht durchgeführt), offene Risiken, KI-Beteiligung, Freigabestatus und nächster Schritt. KI soll keine Freigaben, Tests oder Quellenprüfungen vortäuschen. Die Arbeitsweise selbst regelmäßig auf Nutzen und Dokumentationsaufwand prüfen.
 
 **Nächster Schritt:** M01; parallel M02 vorbereiten. Vor M04 Protokoll und Hypothesen fixieren. Diese Regeln sind bis zur menschlichen Freigabe ein Vorschlag.
+
+## 11. Arbeitsordner und Sprachpflege (D-005)
+
+Jeder Arbeitsordner dokumentiert Zweck, Geltungsbereich, Inhalt, Arbeitsweise, Konventionen und relevante Verweise in einer lokalen README (DE/EN). Lokale Regeln konkretisieren diesen Workflow, ersetzen ihn nicht. Widersprüche explizit klären. Umfang proportional halten; keine redundante Kopie zentraler Regeln. Bei Änderungen beide Sprachfassungen und Links prüfen, IDs und Evidenzstatus erhalten; Abweichungen markieren. Das [Glossar](GLOSSARY.md) dient als Arbeitshilfe, nicht als neue operative Regel. Übersetzungen sind bis zur fachlichen Prüfung Entwürfe. Nach organisatorischer Konsolidierung M01/M02 priorisieren; keine Freigabe oder empirische Verbesserung allein aus Dokumentationsänderungen ableiten.

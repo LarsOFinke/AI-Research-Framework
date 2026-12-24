@@ -1,11 +1,16 @@
 # Entscheidungsjournal
 
-Neue wesentliche Entscheidungen mit [Vorlage](../templates/decision.md) dokumentieren. Keine historischen Entscheidungen ohne Beleg als zeitgenössische Einträge ausgeben.
+[English](README.en.md) · [Projekt](../../README.md)
 
-| ID | Datum | Gegenstand | Status | Referenz |
-|---|---|---|---|---|
-| D-001 | 2026-12-24 | Roadmap und wissenschaftliche Arbeitsweise | Entwurf; menschliche Freigabe offen | [Eintrag](D-001-workflow.md) |
+## Zweck und Geltungsbereich
+Begründete Entwicklungsentscheidungen, nicht empirische Ergebnisse.
 
-| D-002 | 2026-12-24 | Kommunikativer Hintergrund | Entwurf; Freigabe offen | [Eintrag](D-002-communicative-context.md) |
+## Inhalt
+[D-001](D-001-workflow.md) · [D-002](D-002-communicative-context.md) · [D-003](D-003-internationalization.md) · [D-004](D-004-repository-structure.md) · [D-005](D-005-workspace-conventions.md)
 
-- [D-003 – Internationalisierung und Projektname](D-003-internationalization.md)
+## Arbeitsweise und Qualität
+D-IDs nicht wiederverwenden; Alternativen, Prüfkriterien und Freigabe mit der [Vorlage](../templates/decision.md) erfassen. Historische Lücken markieren.
+
+Übergeordnete Regeln: [Workflow](../../WORKFLOW.md) · [Roadmap](../../ROADMAP.md).
+
+Alle Einträge D-001 bis D-005: Entwürfe vom 2026-12-24; menschliche Freigabe offen.

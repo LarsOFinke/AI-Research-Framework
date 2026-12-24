@@ -10,7 +10,7 @@ Download or clone the repository and use both files from the same version:
 
 | File | Purpose |
 |---|---|
-| [Operational instructions](../framework/Project_Instructions_v4.en.txt) | Paste the complete text into the instructions field |
+| [Operational instructions](Project_Instructions_v4.en.txt) | Paste the complete text into the instructions field |
 | [Methodology handbook](Research_Methodology_Guardrails_v4.en.md) | Upload as project knowledge; preserve the filename |
 
 An English translation draft of both operational files is available. The German pair remains the reference; behavioral equivalence has not been tested. Do not automatically rewrite the instructions. If character limits apply, document any changes or choose another environment rather than silently truncating the text.

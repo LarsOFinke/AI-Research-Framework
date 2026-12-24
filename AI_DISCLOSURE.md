@@ -8,3 +8,7 @@ CS-002/D-002: menschlich bereitgestellter Dialog und Lernpunkt; KI-gestützte Ab
 
 
 Die englischen operativen Fassungen wurden KI-gestützt übersetzt. Menschliche fachliche Freigabe und sprachübergreifende Verhaltenstests stehen aus.
+
+D-004: KI-gestützte Repository-Reorganisation und Navigation auf menschlichen Auftrag; keine unabhängige Usability-Prüfung.
+
+D-005: KI-gestützte Arbeitsordner-Dokumentation, Übersetzungen/englische Kurzfassungen, Glossar und technischer Audit. Keine unabhängige Äquivalenz- oder Verhaltensprüfung; siehe [Audit](REPOSITORY_AUDIT.md).

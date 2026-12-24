@@ -4,19 +4,19 @@
 
 **Methodisches Framework für evidenzbasierte, nachvollziehbare und biasbewusste Mensch-KI-Recherche und Entscheidungsfindung.**
 
-[English version](README.en.md) · [Architektur](docs/architecture.md)
+[English version](README.en.md) · [Architektur](framework/architecture.md)
 
 > Wir wollen Erkenntnisse, keinen Sieg. Wir sammeln Wissen, keine Munition.
 
-[DE / EN language status](docs/language-status.md)
+[DE / EN language status](framework/language-status.md)
 
-## Quick Start
+## Schnellstart
+**[Hier starten: Framework und Einrichtung](framework/README.md)**
+
 1. Ein neues KI-Projekt oder einen Gem erstellen.
-2. Den vollständigen Inhalt der [Projektanweisungen](framework/Projektanweisungen_v4.txt) als Projektanweisungen hinterlegen.
-3. Das [Methodenhandbuch](docs/Forschungsmethodik_Guardrails_v4.md) als Projektwissen hochladen.
-4. Einen neuen Chat starten und die Einrichtung prüfen.
-
-**[Installationsanleitung für ChatGPT, Claude, Gemini und weitere KI-Umgebungen](docs/installation.md)**
+2. Die vollständigen [Projektanweisungen](framework/Projektanweisungen_v4.txt) in das Anweisungsfeld kopieren.
+3. Das [Methodenhandbuch](framework/Forschungsmethodik_Guardrails_v4.md) als Projektwissen hochladen.
+4. Einen neuen Chat starten und die [Einrichtung prüfen](framework/installation.md).
 
 ## Motivation
 Sprachmodelle können überzeugende, aber unbelegte Aussagen erzeugen. Sycophancy, Bestätigungsfehler und asymmetrische Prüfmaßstäbe erschweren kritische Recherche. Umgekehrt können endlose Einwände belastbare Ergebnisse verhindern. Dieses eigeninitiierte Forschungs- und Entwicklungsprojekt adressiert beide Risiken.
@@ -37,18 +37,23 @@ Sprachmodelle können überzeugende, aber unbelegte Aussagen erzeugen. Sycophanc
 
 P0 Erkenntnisintegrität hat bei Zielkonflikten Vorrang vor P1 analytischer Qualität, P2 Ergebnisbildung und P3 Kommunikation. Alle Ebenen bleiben verbindlich; dies ist keine zeitliche Abfolge.
 
-## Dokumentation
-- [Entwicklungs- und Forschungsroadmap](ROADMAP.md)
-- [Wissenschaftliche Arbeitsweise](WORKFLOW.md) und [Entscheidungsjournal](development/decisions/README.md)
-- [Methodenhandbuch](docs/Forschungsmethodik_Guardrails_v4.md)
-- [Projektanweisungen](framework/Projektanweisungen_v4.txt)
-- [Architektur](docs/architecture.md)
-- [Entwicklungsjournal](development/README.md) und [erste Fallstudie](development/case-studies/CS-001-energy-transition.md)
-- [Evaluationsplan](evaluation/README.md) und [wissenschaftliche Grundlagen](research/README.md)
-- [Änderungen](CHANGELOG.md) und [KI-Transparenz](AI_DISCLOSURE.md)
+## Repository-Übersicht
+
+| Bereich | Zweck | Einstieg |
+|---|---|---|
+| `framework/` | Alles für die Anwendung von VERITAS | [Framework](framework/README.md) · [Installation](framework/installation.md) · [Architektur](framework/architecture.md) · [Sprachstatus](framework/language-status.md) |
+| `development/` | Fallstudien, Entscheidungen und Begründungen | [Entwicklungsjournal](development/README.md) · [CS-001](development/case-studies/CS-001-energy-transition.md) · [CS-002](development/case-studies/CS-002-communicative-context.md) · [Entscheidungen](development/decisions/README.md) |
+| `evaluation/` | Tests, Bewertung und Reproduzierbarkeit | [Übersicht](evaluation/README.md) · [Protokoll](evaluation/protocol.md) · [Rubrik](evaluation/rubric.md) · [Testfälle](evaluation/test-cases/README.md) · [Rückverfolgbarkeit](evaluation/traceability.md) · [Ergebnisse](evaluation/results/README.md) |
+| `research/` | Wissenschaftliche Grundlagen und Literatur | [Forschung](research/README.md) · [Literaturvorlage](research/templates/literature.md) |
+| Hauptverzeichnis | Projektziele, Arbeitsweise und Transparenz | [Roadmap](ROADMAP.md) · [Workflow](WORKFLOW.md) · [Changelog](CHANGELOG.md) · [Mitwirken](CONTRIBUTING.md) · [KI-Transparenz](AI_DISCLOSURE.md) · [Zitation](CITATION.cff) |
+
+Wer VERITAS nutzen möchte, benötigt nur das zusammengehörige Anweisungs- und Handbuchpaar im KI-Kontext. Wer mitentwickeln möchte, beginnt mit Roadmap und Workflow; wer evaluieren möchte, mit dem Evaluationsprotokoll.
 
 ## Status: Version 4.0
 Erste explorative Praxisanwendung zur Energiewende und zum öffentlichen Diskurs; daraus abgeleitete methodische Änderungen. Eine kontrollierte vergleichende Evaluation ist geplant, nicht durchgeführt. Das Framework ist keine ausführbare Software und keine empirisch validierte Forschungsmethodik. Es garantiert weder richtige Aussagen noch Bias-Freiheit oder zuverlässige Regelbefolgung.
 
 ## Berufsrelevante Kompetenzen
 Requirements Engineering, Prompt und Context Engineering, analytisches Denken, konzeptionelles Systemdesign, Qualitätssicherung, Risikomanagement und technische Dokumentation.
+
+
+[Glossar](GLOSSARY.md) · [Repository-Audit](REPOSITORY_AUDIT.md) · [Fallstudien](development/case-studies/README.md)

@@ -1,4 +1,4 @@
-# Roadmap – AI Research Framework
+# Roadmap – VERITAS
 
 > Erkenntnisse statt Munition gewinnen. Das Ziel im Blick behalten, ohne die Zwischenschritte zu übersehen.
 
@@ -21,7 +21,7 @@ Drei zusammenhängende Forschungsstränge bleiben unterscheidbar: (A) philosophi
 | v4.0 (2026-12-24) | P0–P3, flexible MCDA, Evidenzgewichtung, Abschlusskriterien; Fallstudie CS-001, Evaluationsentwurf und KI-Transparenz | Explorative Anwendung; keine kontrollierte Evaluation |
 | Künftige Releases | Nach Abschluss begründeter Änderungen eintragen | Versionsnummer allein ist kein Wirksamkeitsnachweis |
 
-Quellen: [Changelog](CHANGELOG.md), [Architektur](docs/architecture.md), [CS-001](development/case-studies/CS-001-energy-transition.md), [Evaluationsprotokoll](evaluation/protocol.md). Die Git-Historie wurde für diese Roadmap nicht geprüft. Interne Zwischenstände werden erst nach Beleg ergänzt.
+Quellen: [Changelog](CHANGELOG.md), [Architektur](framework/architecture.md), [CS-001](development/case-studies/CS-001-energy-transition.md), [Evaluationsprotokoll](evaluation/protocol.md). Die Git-Historie wurde für diese Roadmap nicht geprüft. Interne Zwischenstände werden erst nach Beleg ergänzt.
 
 ## 3. Meilensteine und Entscheidungstore
 
@@ -126,3 +126,5 @@ Roadmap bei Releases, relevanten Fallstudien, Evaluationsergebnissen oder begrü
 | 2026-12-24 | Initialer KI-gestützter Entwurf auf Grundlage des v4.0-Pakets und der Projektgespräche | Menschliche Prüfung und Freigabe offen |
 
 Ergänzung: Die [wissenschaftliche Arbeitsweise](WORKFLOW.md) und das [Entscheidungsjournal](development/decisions/README.md) operationalisieren die Pflege dieser Roadmap. Dokumentationsentwurf D-001, Freigabe offen; kein Meilenstein dadurch abgeschlossen.
+
+D-005: Arbeitsordner und Sprachpflege konsolidiert; [Audit](REPOSITORY_AUDIT.md). M01 bleibt offen.

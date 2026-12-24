@@ -10,10 +10,10 @@ Repository herunterladen oder klonen und beide Dateien derselben Version verwend
 
 | Datei | Verwendung |
 |---|---|
-| [Projektanweisungen](../framework/Projektanweisungen_v4.txt) | Vollständigen Text in das Anweisungsfeld kopieren |
+| [Projektanweisungen](Projektanweisungen_v4.txt) | Vollständigen Text in das Anweisungsfeld kopieren |
 | [Methodenhandbuch](Forschungsmethodik_Guardrails_v4.md) | Als Projektwissen hochladen; Dateinamen beibehalten |
 
-Die operative Methodik liegt derzeit auf Deutsch vor; die englische Anleitung ist keine Übersetzung der Guardrails. Die Anweisungen nicht automatisch umschreiben lassen. Bei Zeichenlimits nicht stillschweigend kürzen: Abweichungen dokumentieren oder eine andere Umgebung wählen.
+Die deutsche operative Methodik ist die Referenz. Eine englische Übersetzung beider operativen Dateien liegt als Entwurf vor; die sprachübergreifende Verhaltensäquivalenz wurde noch nicht geprüft. Die Anweisungen nicht automatisch umschreiben lassen. Bei Zeichenlimits nicht stillschweigend kürzen: Abweichungen dokumentieren oder eine andere Umgebung wählen.
 
 ## 2. ChatGPT – Projects
 
